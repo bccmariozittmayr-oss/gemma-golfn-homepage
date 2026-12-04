@@ -3,6 +3,14 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
+## 2026-12-04 — Touchkey-Aufladebonus nur noch bis 08.01.2027 (LIVE)
+
+- Kachel „Touchkey-Aufladebonus“: Ende 28.02. → 08.01.2027, Text beginnt mit „Nur noch bis 8. Jänner 2027!“. Ab 01.03.2027 (Saisonbeginn)
+  startet der Bonus laut Florian wieder → dann neue Kachel.
+- Quelle: Florians Mail 04.12.2026. Freigabe Mario 04.12.2026 (Klick). Ausgerollt mit `deploy_aktionen.py --echt`; Live-Stand vorher = Git f7a0557
+  (inhaltlich geprüft), live nachgeprüft.
+- Offen: Preistabelle Golfschule ab 11.01.2027 (25 Min. € 49/54, 50 Min. € 89/94) – Blockpreise ab 11.01. fehlen noch (Rückfrage Florian).
+
 ## 2026-11-18 — Aktion SiSiSi Bowls in der BAR71 (LIVE)
 
 - Kachel „SiSiSi Bowls in der BAR71“ unter „Das läuft gerade“, sichtbar 18.11.–02.12.2026, danach automatisch ausgeblendet.
