@@ -3,6 +3,13 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
+## 2026-12-04 — Öffnungszeiten Weihnachten & Jahreswechsel (LIVE)
+
+- Karte „Shop & Sekretariat“: Block „Weihnachten & Jahreswechsel“ (23.12. 10–16 · 24.–26.12. zu · 27.–31.12. 10–16 · 1.1. zu · 2.–6.1. 10–16 ·
+  7.1. 14–19 · 8.1. 11–18 · 9.–10.1. zu), `data-bis="2027-01-10"` → ab 11.01. automatisch weg. Label der Dauerzeiten jetzt „Regulär“.
+- Quelle: Mail Markus (Sekretariat Metzenhof, im Auftrag Florian) 04.12.2026. Freigabe Mario 04.12.2026 (Klick). Merge 17ab60b,
+  `deploy_index.py --echt`, Live-Stand vorher = master (geprüft), live nachgeprüft. Toptracer-Boxen/BAR71 (08–21) unverändert.
+
 ## 2026-12-04 — Touchkey-Aufladebonus nur noch bis 08.01.2027 (LIVE)
 
 - Kachel „Touchkey-Aufladebonus“: Ende 28.02. → 08.01.2027, Text beginnt mit „Nur noch bis 8. Jänner 2027!“. Ab 01.03.2027 (Saisonbeginn)
