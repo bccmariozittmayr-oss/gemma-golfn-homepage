@@ -3,6 +3,11 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
+## 2026-12-21 — Workshops 1,5 statt 2 Stunden (LIVE)
+
+- 7 Stellen der Startseite, Preis bleibt 50 € (Armin 28.09.2026, Freigabe Mario 21.12.2026). „Spielen am Platz“ bleibt vorerst 2h, Frage an Florian.
+- Rückweg: `deploy_startseite.py --basis 1e1a897 --zurueck`.
+
 ## 2026-12-21 — Kurspreis 149 € und alte Weiterleitungen (LIVE)
 
 - Platzerlaubniskurs an vier Stellen 149 € inkl. Mitgliedschaft statt „ab € 99,-“ (Florian 19.12.2026: 99 € Kurs + 50 € Mitgliedschaft).
