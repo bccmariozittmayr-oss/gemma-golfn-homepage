@@ -16,6 +16,10 @@ wurde angefasst, der Ausrollweg ist unverändert.
 
 ## Offene Punkte
 
+- [ ] **Menüpunkt „Kurse“ + neue Buchungslinks fertig, NICHT ausgerollt** (Zweig `kurs-reiter-2112`, 21.12.2026, Meldung 9 Michael):
+      „Kurse“ führt zu `platzreife.` und `workshop.gemma-golfn.at` (ohne s), alle 12 alten Links auf metzenhof.at umgestellt. **Erst ausrollen,
+      wenn die Buchung im Clubhaus an ist** (heute 404). Reihenfolge und Rückweg: gemma-crm, `konzepte/kurs-reiter-freischaltung-2112.md`.
+
 - [ ] **Winter-Aktionen 2026/27 eingeplant, NICHT ausgerollt** (Zweig `winter-aktionen-2026`, 28.09.2026):
       7 neue Kacheln in `aktionen.json` mit `start`/`expires` (Super Sale B 01.–13.10., A 14.10.–10.11.,
       Stundenflat 02.10.–31.01., FLO(H)MARKT 12.–26.10., Winterleague bis 13.11., Touchkey 01.11.–28.02.,

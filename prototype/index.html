@@ -320,6 +320,29 @@
         }
         .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(26,105,59,0.3); }
 
+        /* Menüpunkt „Kurse“ mit den zwei Buchungsseiten */
+        .nav-kurse { position: relative; }
+        .nav-kurse summary {
+            list-style: none; cursor: pointer; font-weight: 500; font-size: 0.95rem; letter-spacing: 0.02em;
+            color: var(--black); white-space: nowrap; transition: color 0.2s;
+        }
+        .nav-kurse summary::-webkit-details-marker { display: none; }
+        .nav-kurse summary::after {
+            content: ''; display: inline-block; width: 6px; height: 6px; margin-left: 8px; vertical-align: 3px;
+            border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg);
+        }
+        .nav-kurse[open] summary::after { transform: rotate(225deg); vertical-align: 0; }
+        nav:not(.scrolled) .nav-kurse summary { color: var(--white); }
+        .nav-kurse summary:hover { color: var(--green-dark) !important; }
+        .nav-kurse-liste {
+            position: absolute; top: calc(100% + 14px); left: -16px; min-width: 230px; padding: 8px;
+            background: var(--white); border-radius: 14px; box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+        }
+        .nav-links .nav-kurse-liste a { display: block; padding: 12px; border-radius: 8px; color: var(--black) !important; }
+        .nav-links .nav-kurse-liste a:hover { background: var(--off-white); color: var(--green-dark) !important; }
+        @media (min-width: 769px) and (max-width: 1040px) { .nav-links { gap: 16px; } .nav-cta { white-space: nowrap; } }
+        @media (min-width: 769px) and (max-width: 840px) { .nav-links { gap: 11px; } }
+
         .nav-mobile-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
         .nav-mobile-toggle span { display: block; width: 24px; height: 2px; background: var(--white); margin: 6px 0; transition: 0.3s; }
         nav.scrolled .nav-mobile-toggle span { background: var(--black); }
@@ -847,6 +870,10 @@
             }
             .nav-links.open a { color: var(--black) !important; font-size: 1.1rem; padding: 10px 0; min-height: 44px; display: flex; align-items: center; }
             .nav-links.open .nav-cta { justify-content: center; margin-top: 8px; }
+            nav .nav-kurse summary { color: var(--black) !important; font-size: 1.1rem; min-height: 44px; line-height: 44px; }
+            .nav-kurse { text-align: center; }
+            .nav-kurse-liste { position: static; padding: 0; box-shadow: none; }
+            .nav-links.open .nav-kurse-liste a { display: flex; justify-content: center; }
             .nav-mobile-toggle { display: block; }
             .hero { min-height: 100svh; }
             .hero-buttons { flex-direction: column; align-items: center; }
@@ -1043,6 +1070,15 @@
     <ul class="nav-links" id="navLinks">
         <li><a href="#toptracer">Toptracer</a></li>
         <li><a href="#golfschule">Golfschule</a></li>
+        <li>
+            <details class="nav-kurse" id="navKurse">
+                <summary>Kurse</summary>
+                <div class="nav-kurse-liste">
+                    <a href="https://platzreife.gemma-golfn.at/" target="_blank">Platzerlaubniskurs buchen</a>
+                    <a href="https://workshop.gemma-golfn.at/" target="_blank">Workshop buchen</a>
+                </div>
+            </details>
+        </li>
         <li><a href="#events">Events</a></li>
         <li><a href="#shop">Shop</a></li>
         <li><a href="#bar71">BAR71</a></li>
@@ -1071,7 +1107,7 @@
         <p class="hero-sub">Trainieren. Feiern. Einfach abschlagen.</p>
         <div class="hero-buttons">
             <a href="https://book.sweetspot.io/clubs/gemma-golfn/2090/tee-sheet" target="_blank" class="btn btn-primary">Box buchen</a>
-            <a href="https://workshop.metzenhof.at/" target="_blank" class="btn btn-outline">Workshop buchen</a>
+            <a href="https://workshop.gemma-golfn.at/" target="_blank" class="btn btn-outline">Workshop buchen</a>
             <a href="#events" class="btn btn-outline">Event anfragen</a>
         </div>
     </div>
@@ -1164,8 +1200,8 @@
                     <div class="price-item"><strong>ab € 85,-</strong><span>Privatstunde (50 Min.)</span></div>
                 </div>
                 <div style="display:flex;gap:12px;margin-top:32px;flex-wrap:wrap;" class="fade-up">
-                    <a href="https://workshop.metzenhof.at/" target="_blank" class="btn btn-green">Workshop buchen</a>
-                    <a href="https://platzreife.metzenhof.at/" target="_blank" class="btn btn-dark">Platzreife starten</a>
+                    <a href="https://workshop.gemma-golfn.at/" target="_blank" class="btn btn-green">Workshop buchen</a>
+                    <a href="https://platzreife.gemma-golfn.at/" target="_blank" class="btn btn-dark">Platzreife starten</a>
                     <a href="mailto:office@gemma-golfn.at?subject=Infos%20zur%20Platzreife&body=Hallo%20Gemma%20Golfn%20Team%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20die%20Platzreife%20und%20h%C3%A4tte%20gerne%20n%C3%A4here%20Infos.%0A%0AMit%20freundlichen%20Gr%C3%BC%C3%9Fen" class="btn btn-outline-dark">Mehr Infos anfragen</a>
                 </div>
             </div>
@@ -1267,9 +1303,9 @@
             </div>
 
             <div style="display:flex;gap:12px;margin-top:24px;flex-wrap:wrap;" class="fade-up">
-                <a href="https://platzreife.metzenhof.at/" target="_blank" class="btn btn-green">Platzreife starten</a>
+                <a href="https://platzreife.gemma-golfn.at/" target="_blank" class="btn btn-green">Platzreife starten</a>
                 <a href="mailto:office@gemma-golfn.at?subject=Infos%20zur%20Platzreife&body=Hallo%20Gemma%20Golfn%20Team%2C%0A%0Aich%20interessiere%20mich%20f%C3%BCr%20die%20Platzreife%20und%20h%C3%A4tte%20gerne%20n%C3%A4here%20Infos.%0A%0AMit%20freundlichen%20Gr%C3%BC%C3%9Fen" class="btn btn-outline-dark">Mehr Infos anfragen</a>
-                <a href="https://workshop.metzenhof.at/" target="_blank" class="btn btn-dark">Workshop buchen</a>
+                <a href="https://workshop.gemma-golfn.at/" target="_blank" class="btn btn-dark">Workshop buchen</a>
             </div>
         </div>
 
@@ -1510,7 +1546,7 @@
                     <span>Brauche ich Vorkenntnisse um bei Gemma Golfn zu spielen?</span>
                     <svg width="20" height="20" viewBox="0 0 20 20"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
                 </button>
-                <div class="faq-answer"><p>Nein! Die Toptracer Boxen können ohne Vorkenntnisse genutzt werden. Leihschläger liegen in jeder Abschlagbox bereit. Wer Golf lernen möchte, kann einen <a href="https://platzreife.metzenhof.at/" target="_blank">Platzreifekurs</a> oder <a href="https://workshop.metzenhof.at/" target="_blank">Workshop</a> buchen.</p></div>
+                <div class="faq-answer"><p>Nein! Die Toptracer Boxen können ohne Vorkenntnisse genutzt werden. Leihschläger liegen in jeder Abschlagbox bereit. Wer Golf lernen möchte, kann einen <a href="https://platzreife.gemma-golfn.at/" target="_blank">Platzreifekurs</a> oder <a href="https://workshop.gemma-golfn.at/" target="_blank">Workshop</a> buchen.</p></div>
             </div>
             <div class="faq-item fade-up">
                 <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
@@ -1559,7 +1595,7 @@
                     <span>Bietet ihr Golfunterricht an?</span>
                     <svg width="20" height="20" viewBox="0 0 20 20"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
                 </button>
-                <div class="faq-answer"><p>Ja, unsere PGA-zertifizierte Golfschule bietet <a href="https://platzreife.metzenhof.at/" target="_blank">Platzreifekurse</a> (ab € 99,-), Privatstunden (ab € 46,- für 25 Min.) und <a href="https://workshop.metzenhof.at/" target="_blank">Workshops</a> (€ 50,- für 2 Stunden). Unsere Professionals Florian Haempel und Armin Rössl sind beide Fully Qualified Professionals der PGA of Austria.</p></div>
+                <div class="faq-answer"><p>Ja, unsere PGA-zertifizierte Golfschule bietet <a href="https://platzreife.gemma-golfn.at/" target="_blank">Platzreifekurse</a> (ab € 99,-), Privatstunden (ab € 46,- für 25 Min.) und <a href="https://workshop.gemma-golfn.at/" target="_blank">Workshops</a> (€ 50,- für 2 Stunden). Unsere Professionals Florian Haempel und Armin Rössl sind beide Fully Qualified Professionals der PGA of Austria.</p></div>
             </div>
         </div>
     </div>
@@ -1571,7 +1607,7 @@
     <p class="fade-up">Toptracer Boxen täglich 08:00 – 21:00 Uhr · Dörfling 2, 4484 Kronstorf</p>
     <div class="btn-group fade-up">
         <a href="https://book.sweetspot.io/clubs/gemma-golfn/2090/tee-sheet" target="_blank" class="btn btn-primary">Box buchen</a>
-        <a href="https://workshop.metzenhof.at/" target="_blank" class="btn btn-outline">Workshop buchen</a>
+        <a href="https://workshop.gemma-golfn.at/" target="_blank" class="btn btn-outline">Workshop buchen</a>
         <a href="tel:+437225738950" class="btn btn-outline">Anrufen</a>
     </div>
 </section>
@@ -1673,8 +1709,8 @@
         <div class="footer-col">
             <h4>Angebot</h4>
             <a href="https://book.sweetspot.io/clubs/gemma-golfn/2090/tee-sheet" target="_blank">Toptracer Boxen</a>
-            <a href="https://workshop.metzenhof.at/" target="_blank">Workshops</a>
-            <a href="https://platzreife.metzenhof.at/" target="_blank">Platzreife</a>
+            <a href="https://workshop.gemma-golfn.at/" target="_blank">Workshops</a>
+            <a href="https://platzreife.gemma-golfn.at/" target="_blank">Platzreife</a>
             <a href="mailto:office@gemma-golfn.at?subject=Event-Anfrage">Events & Feiern</a>
             <a href="mailto:office@gemma-golfn.at?subject=Fitting-Termin">Shop & Fitting</a>
         </div>
@@ -1732,6 +1768,15 @@
     document.querySelectorAll('.nav-links a').forEach(a => {
         a.addEventListener('click', () => document.getElementById('navLinks').classList.remove('open'));
     });
+
+    // Menüpunkt „Kurse“ schließen: Klick auf einen Link oder daneben, Escape
+    (function() {
+        const kurse = document.getElementById('navKurse');
+        document.addEventListener('click', e => { if (e.target.closest('a') || !kurse.contains(e.target)) kurse.open = false; });
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && kurse.open) { kurse.open = false; kurse.querySelector('summary').focus(); }
+        });
+    })();
 
     // Befristete Inhalte (z.B. alte Öffnungszeiten) nach ihrem Datum ausblenden: data-bis="JJJJ-MM-TT"
     (function() {
