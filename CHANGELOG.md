@@ -3,6 +3,13 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
+## 2026-12-21 — Kurspreis 149 € und alte Weiterleitungen (LIVE)
+
+- Platzerlaubniskurs an vier Stellen 149 € inkl. Mitgliedschaft statt „ab € 99,-“ (Florian 19.12.2026: 99 € Kurs + 50 € Mitgliedschaft).
+- `.htaccess`: 9 Weiterleitungen auf Abschnitte (z. B. /golfschule/) endeten auf 404, Zusatz `NE` ergänzt.
+- Freigabe Mario 21.12.2026 (Klick). Merge 518ec27, ausgerollt mit `prototype/Werkzeuge/deploy_startseite.py` (vergleicht vorher den
+  Serverstand, prüft danach, geht bei Fehler selbst zurück; sicherer als `deploy_index.py`). Rückweg: `--basis 5ee392e --zurueck`.
+
 ## 2026-12-04 — Öffnungszeiten Weihnachten & Jahreswechsel (LIVE)
 
 - Karte „Shop & Sekretariat“: Block „Weihnachten & Jahreswechsel“ (23.12. 10–16 · 24.–26.12. zu · 27.–31.12. 10–16 · 1.1. zu · 2.–6.1. 10–16 ·

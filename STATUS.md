@@ -1,6 +1,6 @@
 # STATUS — Gemma Golfn Homepage
 
-**Letzte Aktualisierung:** 28.09.2026
+**Letzte Aktualisierung:** 21.12.2026 (Kurspreis 149 € und Weiterleitungen live; Kurs-Reiter fertig auf Zweig `kurs-reiter-2112`, erst nach Freigabe der Online-Buchung ausrollen)
 
 ## Aktueller Stand
 
