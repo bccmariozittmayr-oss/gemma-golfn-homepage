@@ -3,6 +3,11 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
+## 2026-12-22 — Workshop-Preise und Playing Lesson (Zweig, NICHT live)
+
+- Florian 22.12.2026: Pitchen/Bunker, Langes Spiel, Driver 49 €; „Spielen am Platz“ heißt Playing Lesson (18 Loch, ca. 4 h, 129 € p.P., max. 3).
+- Übersicht und FAQ „ab € 49,-“; Putten & Chippen bleibt 50 €, bis Florian den Preis nennt.
+
 ## 2026-12-21 — Workshops 1,5 statt 2 Stunden (LIVE)
 
 - 7 Stellen der Startseite, Preis bleibt 50 € (Armin 28.09.2026, Freigabe Mario 21.12.2026). „Spielen am Platz“ bleibt vorerst 2h, Frage an Florian.
