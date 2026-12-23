@@ -3,10 +3,9 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
-## 2026-12-23 — Shop am 7. und 8.1. von 10 bis 16 Uhr (LIVE)
+## 2026-12-23 — Shop-Zeiten 7. und 8.1.: kurz geändert und wieder zurück (LIVE)
 
-- Bisher Do 14–19 und Fr 11–18 (Mail Markus 04.12.2026). Neu 27.12. bis 8.1. täglich 10–16 Uhr außer 1.1. (Markus und Mario 23.12.2026).
-- Rückweg: `deploy_startseite.py --basis f27c258 --zurueck`.
+- Am Abend kurz auf 10–16 Uhr gestellt, Markus hat danach bestätigt: Die bisherigen Zeiten stimmen (Do 7.1. 14–19, Fr 8.1. 11–18).
 
 ## 2026-12-22 — Workshop-Preise und Playing Lesson (LIVE)
 
