@@ -3,6 +3,11 @@
 Neueste Einträge oben. Details stehen in der Git-Historie (`git log`);
 hier steht nur, was fachlich wichtig war.
 
+## 2026-12-23 — Shop am 7. und 8.1. von 10 bis 16 Uhr (LIVE)
+
+- Bisher Do 14–19 und Fr 11–18 (Mail Markus 04.12.2026). Neu 27.12. bis 8.1. täglich 10–16 Uhr außer 1.1. (Markus und Mario 23.12.2026).
+- Rückweg: `deploy_startseite.py --basis f27c258 --zurueck`.
+
 ## 2026-12-22 — Workshop-Preise und Playing Lesson (LIVE)
 
 - Florian 22.12.2026: Pitchen/Bunker, Langes Spiel, Driver 49 €; „Spielen am Platz“ heißt Playing Lesson (18 Loch, ca. 4 h, 129 € p.P., max. 3).
